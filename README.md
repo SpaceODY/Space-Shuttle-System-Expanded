@@ -1,41 +1,7 @@
 # Space Shuttle System Expanded
 
-# Highly suggest to use the newest mod instead. It's way better and can be found here: https://github.com/giuliodondi/Space-Shuttle-System-Expanded
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
-# Seriously though, use the newer one linked above
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
-# I am being serious
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
-#
+**This mod is no longer maintained.** Please use the newer, actively developed version instead: https://github.com/giuliodondi/Space-Shuttle-System-Expanded
+
 DESIGNED FOR KSP RO/RSS 1.12.3 (May work on other versions)
 
 MODS REQUIRED: ASET (Core, Avionics, Rover props), JSI(Raster prop monitor), KSPWheel, B9PartSwitch, FAR (Ferram Aerospace Research)
